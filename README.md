@@ -2,7 +2,7 @@
 
 🚀 **Frontend Developer | Angular Enthusiast | UI/UX Focused**
 
-I’m a frontend developer with **2 years of professional experience** specializing in **Angular**, building scalable, responsive, and user-friendly web applications.  
+I’m a frontend developer with **2+ years of professional experience** specializing in **Angular**, building scalable, responsive, and user-friendly web applications.  
 Passionate about writing clean code, implementing best practices, and creating smooth user experiences.
 
 ---
