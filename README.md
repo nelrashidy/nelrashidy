@@ -52,7 +52,7 @@ A corporate website for **Kayan**, a construction and finishing company establis
 
 ---
 
-### 🔹 [K-Energy](https://k-energy.com) — *Corporate Website (Angular v16)*
+### 🔹 [K-Energy](https://kenergy-eg.com) — *Corporate Website (Angular v16)*
 A **corporate website** for **K-Energy**, a solar solutions provider delivering **state-of-the-art renewable energy systems** across **industrial, agricultural, educational, tourism, and residential sectors**.  
 - Enhanced and optimized an **almost complete Angular v16 project**.  
 - Improved **responsiveness, accessibility, and cross-browser compatibility**.  
